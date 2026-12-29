@@ -1,0 +1,6 @@
+{
+  "name": "SpectraLab",
+  "description": "Interactive IR, Raman, 1H/13C NMR, Mass Spectrometry, and Gas Chromatography simulator with real-time molecular vibration animations for A-Level and undergraduate chemistry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
